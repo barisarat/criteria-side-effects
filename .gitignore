@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.env
+.ipynb_checkpoints/
+
+# fetched or derived inputs, rebuilt by the notebooks
+/clef-tar/
+/data/pubmed/
+/data/records.jsonl
+/data/docs.jsonl
+/data/docs.year.jsonl
+/data/docs.trec.jsonl
+/data/trec/
